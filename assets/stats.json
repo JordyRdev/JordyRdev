@@ -11,8 +11,8 @@
       "repo": "github-profile-arcade",
       "workflow": "Build profile",
       "conclusion": "success",
-      "seconds": 53,
-      "finished": "2026-12-18T11:28:30Z"
+      "seconds": 56,
+      "finished": "2026-12-19T10:53:35Z"
     },
     {
       "repo": "llm-eval-security-tests",
@@ -32,8 +32,8 @@
       "repo": "llm-redteam-kit",
       "workflow": "Red team",
       "conclusion": "success",
-      "seconds": 53,
-      "finished": "2026-12-19T09:10:46Z"
+      "seconds": 61,
+      "finished": "2026-12-20T09:20:05Z"
     },
     {
       "repo": "llm-redteam-kit",
@@ -53,8 +53,8 @@
       "repo": "powerbi-playwright-dashboard",
       "workflow": "CI",
       "conclusion": "success",
-      "seconds": 282,
-      "finished": "2026-12-18T21:18:36Z"
+      "seconds": 295,
+      "finished": "2026-12-19T20:25:52Z"
     },
     {
       "repo": "powerplatform-data-issue-desk",
@@ -73,45 +73,8 @@
   ],
   "calendar": {
     "total": 420,
-    "start": "2025-12-14",
+    "start": "2025-12-21",
     "weeks": [
-      [
-        [
-          0,
-          0,
-          0
-        ],
-        [
-          1,
-          0,
-          0
-        ],
-        [
-          2,
-          0,
-          0
-        ],
-        [
-          3,
-          0,
-          0
-        ],
-        [
-          4,
-          0,
-          0
-        ],
-        [
-          5,
-          0,
-          0
-        ],
-        [
-          6,
-          0,
-          0
-        ]
-      ],
       [
         [
           0,
@@ -2035,8 +1998,15 @@
           0,
           0
         ]
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ]
       ]
     ]
   },
-  "updated": "2026-12-19T10:07:56+00:00"
+  "updated": "2026-12-20T10:13:39+00:00"
 }
