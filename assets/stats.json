@@ -11,8 +11,8 @@
       "repo": "github-profile-arcade",
       "workflow": "Build profile",
       "conclusion": "success",
-      "seconds": 50,
-      "finished": "2026-12-24T12:38:31Z"
+      "seconds": 51,
+      "finished": "2026-12-25T12:24:36Z"
     },
     {
       "repo": "llm-eval-security-tests",
@@ -32,8 +32,8 @@
       "repo": "llm-redteam-kit",
       "workflow": "Red team",
       "conclusion": "success",
-      "seconds": 50,
-      "finished": "2026-12-25T10:27:49Z"
+      "seconds": 44,
+      "finished": "2026-12-26T09:54:36Z"
     },
     {
       "repo": "playwright-typescript-portfolio",
@@ -46,8 +46,8 @@
       "repo": "powerbi-playwright-dashboard",
       "workflow": "CI",
       "conclusion": "success",
-      "seconds": 306,
-      "finished": "2026-12-24T22:08:04Z"
+      "seconds": 313,
+      "finished": "2026-12-25T22:04:24Z"
     },
     {
       "repo": "powerplatform-data-issue-desk",
@@ -2022,9 +2022,14 @@
           5,
           0,
           0
+        ],
+        [
+          6,
+          0,
+          0
         ]
       ]
     ]
   },
-  "updated": "2026-12-25T11:37:59+00:00"
+  "updated": "2026-12-26T11:03:08+00:00"
 }
